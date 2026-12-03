@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "blender_render_recovery"
+version = "1.4.0"
+name = "渲染助手 · 队列与续渲染"
+tagline = "排队渲染多个项目并从缺失帧自动恢复"
+maintainer = "Render Recovery Contributors"
+type = "add-on"
+tags = ["Render"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+platforms = ["windows-x64"]
+
+[permissions]
+files = "保存本地任务、日志和渲染输出"
+network = "通过用户配置的 SMTP 服务器发送通知"
